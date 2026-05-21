@@ -1,0 +1,15 @@
+date,description,amount,category,account
+2026-05-01,Salary,4200.00,Income,Checking
+2026-05-02,Rent,-1500.00,Housing,Checking
+2026-05-03,Electric Utility,-132.40,Utilities,Checking
+2026-05-04,Grocery Store,-118.42,Food,Checking
+2026-05-05,Coffee Shop,-6.25,Food,Checking
+2026-05-06,Gas Station,-48.10,Transportation,Credit Card
+2026-05-07,Internet Provider,-79.99,Utilities,Credit Card
+2026-05-08,Netflix,-18.99,Entertainment,Credit Card
+2026-05-09,Amazon Marketplace,-86.73,Shopping,Credit Card
+2026-05-10,Pharmacy,-24.30,Healthcare,Credit Card
+2026-05-11,Restaurant,-62.18,Food,Credit Card
+2026-05-15,Auto Insurance,-144.00,Insurance,Checking
+2026-05-18,Unexpected Car Repair,-640.00,Transportation,Checking
+2026-05-21,Payroll Bonus,500.00,Income,Checking
